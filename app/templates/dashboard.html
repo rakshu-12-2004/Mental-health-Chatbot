@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Welcome to Your Dashboard, {{ user.username }}!</h1>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </header>
+        <main>
+            <section class="mood-trends">
+                <h2>Your Mood Trends</h2>
+                <canvas id="moodChart"></canvas>
+            </section>
+            <section class="mood-input">
+                <h2>Log Your Mood</h2>
+                <form action="{{ url_for('log_mood') }}" method="POST">
+                    <label for="mood">How are you feeling today?</label>
+                    <input type="text" id="mood" name="mood" required>
+                    <button type="submit">Submit</button>
+                </form>
+            </section>
+        </main>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>

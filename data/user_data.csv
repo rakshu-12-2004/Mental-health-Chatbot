@@ -1,0 +1,5 @@
+name,age,designation,past_diagnosis,mood_history
+John Doe,30,Software Engineer,None,"happy,sad,neutral"
+Jane Smith,25,Graphic Designer,Anxiety,"happy,anxious,sad"
+Alice Johnson,28,Data Scientist,Depression,"neutral,sad,happy"
+Bob Brown,35,Project Manager,None,"happy,neutral,anxious"
